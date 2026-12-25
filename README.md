@@ -1,2 +1,2 @@
-# zh-pk-n
+# zhipkin
 Cryptocurrency Market Monitoring Android Application
